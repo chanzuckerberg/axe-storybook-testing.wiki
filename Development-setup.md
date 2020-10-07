@@ -1,5 +1,3 @@
-# Development setup
-
 To work on this project, you'll need to do some setup.
 
 ## Requirements
