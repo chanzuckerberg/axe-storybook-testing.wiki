@@ -41,7 +41,7 @@ This will install the demo app's dependencies and run `yarn link` in the right d
 
 ## Test your setup
 
-Make sure everything is working by running any of the following
+Make sure everything is working by running any or all of the following (each command is independent, and can be ran in any order):
 
 - `yarn demo:storybook` - Run the demo app's Storybook.
 - `yarn demo` - Run axe-storybook-testing on the demo app. There should be some "failures".
@@ -49,4 +49,4 @@ Make sure everything is working by running any of the following
 
 ## And, you're done!
 
-Congrats! You have a fully-functioning development setup.
+Congrats! You have a fully-functional development setup.
