@@ -59,8 +59,8 @@ libnss3 libasound2 libatk1.0-0 libc6 ca-certificates fonts-liberation lsb-releas
 ```
 [reference](https://techoverflow.net/2018/06/05/how-to-fix-puppetteer-error-while-loading-shared-libraries-libx11-xcb-so-1-cannot-open-shared-object-file-no-such-file-or-directory/)
 
-#### I can't load http://localhost:6006/ when running Storybook
-If you're using a dev server, make sure you have the following in line your local `~/.ssh/config`:
+#### I can't load localhost:6006 when running Storybook
+If you're using a dev server, make sure you have the following line in your local `~/.ssh/config`:
 ```
 LocalForward 6006 localhost:6006
 ```
