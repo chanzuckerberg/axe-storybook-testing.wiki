@@ -45,7 +45,7 @@ Make sure everything is working by running any or all of the following (each com
 
 - `yarn demo:storybook` - Run the demo app's Storybook.
 - `yarn demo` - Run axe-storybook-testing on the demo app. There should be some "failures".
-- `yarn test` - Run linting, type checking, unit tests, and integration tests in one command.
+- `yarn all` - Run linting, type checking, unit tests, and integration tests in one command.
 
 ### Troubleshooting
 #### I'm hitting an error "browserType.launch: Host system is missing dependencies"
