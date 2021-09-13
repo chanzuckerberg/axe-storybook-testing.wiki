@@ -2,7 +2,7 @@
 1. Update the [version number in the package.json](https://github.com/chanzuckerberg/axe-storybook-testing/blob/main/package.json#L3), following [semver](https://semver.org/)
 1. Update the CHANGELOG.md file. Add a heading for the new version and the release date below the "unreleased" heading. Move any items in the "unreleased" section into the section for the new version, along with any other items that will be in the release.
 
-   For exapmle, if the CHANGELOG looks like
+   For example, if the CHANGELOG looks like
 
    ```md
    ## Unreleased
