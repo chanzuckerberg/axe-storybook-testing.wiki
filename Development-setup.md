@@ -48,7 +48,8 @@ Make sure everything is working by running any or all of the following (each com
 - `yarn all` - Run linting, type checking, unit tests, and integration tests in one command.
 
 ### Troubleshooting
-#### I'm hitting an error "browserType.launch: Host system is missing dependencies"
+
+#### [Linux] I'm hitting an error "browserType.launch: Host system is missing dependencies"
 You need to install some missing packages. Try
 ```
 sudo apt-get install gconf-service libxext6 libxfixes3 libxi6 libxrandr2 libxrender1 libcairo2 \
@@ -59,10 +60,11 @@ libnss3 libasound2 libatk1.0-0 libc6 ca-certificates fonts-liberation lsb-releas
 ```
 [reference](https://techoverflow.net/2018/06/05/how-to-fix-puppetteer-error-while-loading-shared-libraries-libx11-xcb-so-1-cannot-open-shared-object-file-no-such-file-or-directory/)
 
-#### I can't load localhost:6006 when running Storybook
-If you're using a dev server, make sure you have the following line in your local `~/.ssh/config`:
+#### [Linux] I can't load localhost:6006 when running Storybook
+
+If you're using a remote development server (such as a CZI dev server), make sure you've setup your local ssh config to forward the Storybook port `~/.ssh/config`:
 ```
-LocalForward 6006 localhost:6006
+LocalForward 6007 localhost:6007
 ```
 
 ## And, you're done!
