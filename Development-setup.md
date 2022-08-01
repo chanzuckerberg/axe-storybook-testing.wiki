@@ -37,7 +37,7 @@ Run
 yarn demo:setup
 ```
 
-This will install the demo app's dependencies and run `yarn link` in the right directories to make the demo app use the local project.
+This will install the demo app's dependencies.
 
 ## Test your setup
 
