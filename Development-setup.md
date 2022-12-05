@@ -4,7 +4,7 @@ To work on this project, you'll need to do some setup.
 
 Ensure you have the following installed
 
-- [Node](https://nodejs.org/en/)
+- [Node](https://nodejs.org/en/) - you can use [nodenv](https://github.com/nodenv/nodenv) to install the right version with `nodenv install`
 - [Yarn](https://classic.yarnpkg.com/en/)
 
 ## Clone the project
