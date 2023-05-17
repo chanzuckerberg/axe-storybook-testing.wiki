@@ -28,7 +28,7 @@
 1. Push this commit
 1. Go to the [releases page](https://github.com/chanzuckerberg/axe-storybook-testing/releases) and draft a new release
 1. Enter the version (i.e. v6.6.6) into the "tag version" and "release title" fields
-1. Leave "describe this release" blank, since you've already updated the CHANGELOG.
+1. Copy the version's content from the CHANGELOG into "describe this release".
 1. Click "publish release". This will create a tag for the version
 1. From your terminal, run `git pull` to pull down the tag
 1. Run `npm publish --dry-run` to see what files will be published
