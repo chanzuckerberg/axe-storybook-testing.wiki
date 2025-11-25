@@ -2,8 +2,6 @@ Since [Storybook v8.5.0][storybook-docs], it has been possible to use the toolin
 
 **This will be the recommended path forward**. In 2026, this project will be archived and messaging will be added to the project, signaling its deprecation.
 
-[storybook-docs]: https://github.com/storybookjs/storybook/releases/tag/v8.5.0
-[storybook-a11y]: https://storybook.js.org/docs/writing-tests/accessibility-testing
 
 ----
 
@@ -54,7 +52,7 @@ Since [Storybook v8.5.0][storybook-docs], it has been possible to use the toolin
 
 ### Changes to Story Files
 
-* Swap out `axe` config for `a11y` config
+* Swap out `axe` config for `a11y` [config][storybook-a11y-config] where possible (example):
 
 ```diff
 -axe: {
@@ -79,3 +77,10 @@ Since [Storybook v8.5.0][storybook-docs], it has been possible to use the toolin
 +  },
 +}
 ```
+----
+
+After these changes, you should be up and running with storybook's a11y tooling!
+
+[storybook-docs]: https://github.com/storybookjs/storybook/releases/tag/v8.5.0
+[storybook-a11y]: https://storybook.js.org/docs/writing-tests/accessibility-testing
+[storybook-a11y-config: https://storybook.js.org/docs/writing-tests/accessibility-testing/#configure
