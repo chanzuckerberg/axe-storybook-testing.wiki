@@ -83,4 +83,4 @@ After these changes, you should be up and running with storybook's a11y tooling!
 
 [storybook-docs]: https://github.com/storybookjs/storybook/releases/tag/v8.5.0
 [storybook-a11y]: https://storybook.js.org/docs/writing-tests/accessibility-testing
-[storybook-a11y-config: https://storybook.js.org/docs/writing-tests/accessibility-testing/#configure
+[storybook-a11y-config]: https://storybook.js.org/docs/writing-tests/accessibility-testing/#configure
