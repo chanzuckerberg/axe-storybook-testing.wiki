@@ -1,4 +1,4 @@
-Since [Storybook v8.5.0][storybook-docs], it has been possible to use the tooling in the project to run accessibility tests in CI. This document explains how to migrate off of `axe-storybook-testing` and use the built-in (and optional) storybook tooling to achieve the same test coverage without this extra dependency. See the [storybook accessibility testing documentation][storybook-a11y] for more information.
+Since [Storybook v8.5.0][storybook-docs], it has been possible to use the tooling in the project to run accessibility tests in CI. This document explains how to migrate off of this project, switching to the built-in (and optional) storybook tooling. See the [storybook accessibility testing documentation][storybook-a11y] for more information.
 
 **This will be the recommended path forward**. In 2026, this project will be archived and messaging will be added to the project, signaling its deprecation.
 
